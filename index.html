@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OCR Scanner</title>
+    <style>
+      body { font-family: Arial, sans-serif; margin: 0; padding: 2rem; background: #f5f7fb; color: #222; }
+      main { max-width: 640px; margin: 0 auto; background: #fff; border-radius: 16px; box-shadow: 0 20px 35px -25px rgba(15,23,42,0.4); padding: 2.5rem; }
+      h1 { margin-top: 0; font-size: 1.75rem; }
+      input[type="file"] { margin: 1.5rem 0; }
+      #status { margin-bottom: 1rem; color: #555; }
+      #output { white-space: pre-wrap; background: #0f172a; color: #f8fafc; padding: 1rem 1.25rem; border-radius: 12px; min-height: 180px; line-height: 1.5; font-size: 0.95rem; overflow-x: auto; }
+      button { padding: 0.6rem 1rem; border-radius: 10px; border: none; background: #3b82f6; color: #fff; cursor: pointer; font-size: 0.95rem; }
+      button:disabled { background: #94a3b8; cursor: not-allowed; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Upload an image to extract text</h1>
+      <p>Select an image file and the OCR script will process it directly in your browser.</p>
+      <input type="file" id="imageInput" accept="image/*" />
+      <div id="status">Awaiting image upload...</div>
+      <pre id="output">No text extracted yet.</pre>
+    </main>
+
+    <script type="module" src="ocr.js"></script>
+  </body>
+</html>
